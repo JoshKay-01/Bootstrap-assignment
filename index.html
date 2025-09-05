@@ -1,0 +1,445 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bootstap Assignment</title>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"></script>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+    <!-- Bootstrap 5.3.3 CSS and JS TO BE USED FOR THE CAROUSEL TO FUNCTION-->
+<script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.min.js"></script>
+</head>
+
+<body>
+    <nav class="navbar navbar-expand-lg bg-dark p-2 navbar-dark text-light fixed-top">
+        <div class="container">
+            <span class="navbar-brand">
+                JoshWebWorld
+            </span>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navmenu">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navmenu">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a href="#learn" class="nav-link">
+                            Things to Learn
+                        </a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a href="#questions" class="nav-link">
+                            Questions
+                        </a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a href="#instructors" class="nav-link">
+                            Instructors
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+    <!-- Showcase -->
+    <section class="bg-dark text-light text-md-start text-center pb-4">
+        <div class="container">
+            <div class="d-md-flex align-items-center p-3">
+                <div class="">
+                    <h1>Become a <a href="#" class="text-warning text-decoration-none" id="title"> Web Developer</a></h1>
+                    <p class="lead">Go from absolute beginner to a paid professional. Working on real life projects.</p>
+                    <button class="btn btn-primary btn-lg" data-bs-toggle="modal" data-bs-target="#registerModal"> Register Now!</button>
+                </div>
+                
+                <img src="images/joshua.png" alt="my image" class="img-fluid rounded-circle d-none d-md-block p-1" id="myimage">
+            </div>
+        </div>
+    </section>
+
+    <!-- Modal -->
+<div class="modal fade" id="registerModal" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h5 class="modal-title" id="exampleModalLabel">Bootstrap Bootcamp Registration Form</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body">
+       <p class="lead">Fill out the form below to register</p>
+
+        <div class="mb-3">
+  <label for="firstname" class="form-label">First Name</label>
+  <input type="text" class="form-control" id="firstname" placeholder="Enter First Name">
+</div>
+<div class="mb-3">
+  <label for="lastname" class="form-label">Last Name</label>
+  <input type="text" class="form-control" id="lastname" placeholder="Enter Last Name">
+</div>
+<div class="mb-3">
+<label for="email" class="form-label">Email</label>
+  <input type="text" class="form-control" id="email" placeholder="Enter Email">
+</div>
+<div class="mb-3">
+<label for="phone" class="form-label">Phone</label>
+  <input type="text" class="form-control" id="phone" placeholder="Enter Phone Number">
+</div>
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+        <button type="button" class="btn btn-primary">Save changes</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+    <!-- Newsletter -->
+
+    <section class="bg-primary text-light p-3 ">
+        <div class="container">
+            <div class="d-md-flex justify-content-between">
+                <h3 class="text-center text-md-start">Sign up for our Newsletter</h3>
+
+                <div class="input-group ">
+                    <input type="text" class="form-control" placeholder="Enter Your Email">
+                    <button class="btn btn-dark btn-large" type="button" id="button-addon2">Send</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+<!-- Showroom -->
+<section class="py-5" id="boxes">
+    <div class="container">
+    <div class="row text-center g-3 g-4-md" >
+        <div class="col-md">
+            <div class="card bg-dark text-light">
+            <div class="card-body">
+                <div class="display-3">
+                    <i class="bi bi-laptop"></i>
+                </div>
+             <h3 class="card-title">Virtual Learning</h3>
+                <p class="card-text">Learn remotely with interactive 
+                    and engaging online courses</p>
+                <a href="#" class="btn btn-primary">Read More</a>
+            </div>
+        </div>
+        </div>
+
+        <div class="col-md">
+             <div class="card bg-secondary text-light">
+            <div class="card-body">
+                <div class="display-3"><i class="bi bi-boxes"></i></div>
+             <h3 class="card-title ">Project Based</h3>
+                <p class="card-text">Gain practical skills through real-world project-based learning</p>
+                <a href="#" class="btn btn-primary">Read More</a>
+            </div>
+             </div>
+        </div> 
+
+        <div class="col-md">
+            <div class="card bg-dark text-light">
+                <div class="card-body">
+                    <div class="display-3"><i class="bi bi-mortarboard"></i></div>
+                    <h3 class="card-title">Certification</h3>
+                    <p class="card-text">Earn a recognized certification to boost your career prospects.</p>
+                    <a href="#" class="btn btn-primary">Read More</a>
+                </div>
+            </div>
+        </div>
+    </div>
+    </div>
+    </div>
+</section>
+
+<!-- Learn Section -->
+<section>
+    <div class="container">
+        <div class="row text-dark text-center">
+            <div class="col-md img-fluid p-5 w-30 w-md-100" id="learn">
+            <img src="images/corsicasailing.png" alt="learn image" class="img-fluid d-block mx-auto  ">
+</div>
+            <div class="col-md text-md-start">
+                <h3>
+                    Go from Zero to Hero
+                </h3>
+                <p class="lead">
+                    Transform your skills from beginner to expert with our comprehensive web development courses designed for all levels.
+                </p>
+                <p>
+                    Learn the skills you need to succeed in the
+                     tech industry and take your career to the next level.
+                     This is a programming course designed for beginners.
+                     You have the potential to become a skilled developer with the right guidance and resources.
+                </p>
+                <a href="#" class="text-dark text-decoration-none">
+                    <i class="bi bi-chevron-right">Read More</i>
+                </a>
+            </div>
+
+           
+        </div>
+    </div>
+</section>
+
+<!-- Carousel Section -->
+<section>
+    <div id="mycarousel" class="carousel slide" data-bs-ride="carousel">
+  <div class="carousel-indicators">
+    <button type="button" data-bs-target="#mycarousel" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+    <button type="button" data-bs-target="#mycarousel" data-bs-slide-to="1" aria-label="Slide 2"></button>
+    <button type="button" data-bs-target="#mycarousel" data-bs-slide-to="2" aria-label="Slide 3"></button>
+  </div>
+  <div class="carousel-inner">
+    <div class="carousel-item active">
+      <img src="images/bg5.webp" alt="...">
+      <div class="carousel-caption">
+        <div class="row justify-content-between align-items-center">
+          <div class="col-md pb-md-5">
+            <img src="images/react.js.png" alt="react image" class="img-fluid w-100 d-none d-md-block">
+           </div>
+            <div class="col-md text-md-start pb-md-5 mb-md-5 fw-bold">
+            <h3>Master ReactJS, NodeJS, ExpressJS, MongoDB and Next.js</h3>
+            <p>
+                Become a full-stack developer with our comprehensive courses on ReactJS, NodeJS, ExpressJS, MongoDB and Next.js
+            </p>
+            <p>
+                Learn to build responsive front-end applications with ReactJS, optimize your development with Next.js, 
+                create powerful back-end services using NodeJS and ExpressJS and efficiently manage databases with MongoDB. 
+                Our hands-on courses offer real-world projects and expert guidance to help you master modern web development technologies.
+            </p>
+            </div>
+            </div>
+            </div>
+            </div>
+
+<div class="carousel-item active">
+      <img src="images/bg1.jpg" alt="...">
+      <div class="carousel-caption">
+        <div class="row justify-content-between align-items-center">
+          <div class="col-md pb-md-5">
+            <img src="images/mongo.png" alt="mongo image" class="img-fluid w-200 d-none d-md-block">
+           </div>
+            <div class="col-md text-md-start pb-md-5 mb-md-5 fw-bold">
+            <h3>Master ReactJS, NodeJS, ExpressJS, MongoDB and Next.js</h3>
+            <p>
+                Rise up to the challenge of becoming a full-stack developer to build modern web applications.
+            </p>
+            <p>
+                Building responsive front-end applications will further enhance your skills and present you with opportunities to create 
+                powerful back-end services. Our hands-on courses offer real-world projects and expert guidance to help you master modern 
+                web development technologies.
+            </p>
+            </div>
+            </div>
+            </div>
+            </div>
+
+<div class="carousel-item active">
+      <img src="images/bg2.jpg" alt="...">
+      <div class="carousel-caption">
+        <div class="row justify-content-between align-items-center ">
+          <div class="col-md pb-md-5">
+            <img src="images/nodejs.png" alt="nodejs image" class="img-fluid w-100 d-none d-md-block">
+           </div>
+            <div class="col-md text-md-start pb-md-5 mb-md-5 fw-bold">
+            <h3>Master ReactJS, NodeJS, ExpressJS, MongoDB and Next.js</h3>
+            <p>
+                Become a sought-after developer with our comprehensive courses.
+            </p>
+            <p>
+                Real life applications of these technologies will enable you to create powerful back-end services 
+                and efficiently manage databases in line with the modern web development landscape. 
+                Your journey to becoming a full-stack developer starts here.
+            </p>
+            </div>
+            </div>
+            </div>
+            </div>
+</div>
+
+
+  <button class="carousel-control-prev" type="button" data-bs-target="#mycarousel" data-bs-slide="prev">
+    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Previous</span>
+  </button>
+  <button class="carousel-control-next" type="button" data-bs-target="#mycarousel" data-bs-slide="next">
+    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Next</span>
+  </button>
+</div>
+</section>
+
+
+<!-- Questions and Accordion Section -->
+ <section class="py-4">
+    <div class="container" id="questions">
+        <h2>Frequently Asked Questions</h2>
+
+        <div class="accordion accordion-flush" id="accordionFlushExample">
+  <div class="accordion-item">
+    <h2 class="accordion-header" id="flush-headingOne">
+      <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#flush-collapseOne" aria-expanded="false" aria-controls="flush-collapseOne">
+        What is the duration of the courses?
+      </button>
+    </h2>
+    <div id="flush-collapseOne" class="accordion-collapse collapse" aria-labelledby="flush-headingOne" data-bs-parent="#accordionFlushExample">
+      <div class="accordion-body">The duration of the courses varies depending on the specific program and your learning pace. Typically, our courses are designed to be completed within a few weeks to a few months.</div>
+    </div>
+  </div>
+  <div class="accordion-item">
+    <h2 class="accordion-header" id="flush-headingTwo">
+      <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#flush-collapseTwo" aria-expanded="false" aria-controls="flush-collapseTwo">
+        What will I be able to do after completing the courses?
+      </button>
+    </h2>
+    <div id="flush-collapseTwo" class="accordion-collapse collapse" aria-labelledby="flush-headingTwo" data-bs-parent="#accordionFlushExample">
+      <div class="accordion-body">After completing the courses, you will have the skills and knowledge to build full-stack web applications using ReactJS, NodeJS, ExpressJS, MongoDB, and Next.js. You will be able to create responsive user interfaces, develop RESTful APIs, manage databases, and deploy your applications.</div>
+    </div>
+  </div>
+  <div class="accordion-item">
+    <h2 class="accordion-header" id="flush-headingThree">
+      <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#flush-collapseThree" aria-expanded="false" aria-controls="flush-collapseThree">
+        Is there certificate after the training?
+      </button>
+    </h2>
+    <div id="flush-collapseThree" class="accordion-collapse collapse" aria-labelledby="flush-headingThree" data-bs-parent="#accordionFlushExample">
+      <div class="accordion-body">Yes, upon successful completion of the courses, you will receive a certificate that validates your skills and knowledge in the respective technologies.</div>
+    </div>
+  </div>
+  <div class="accordion-item">
+    <h2 class="accordion-header" id="flush-headingTwo">
+      <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#flush-collapseTwo" aria-expanded="false" aria-controls="flush-collapseTwo">
+        What prerequisites are needed for the courses?
+      </button>
+    </h2>
+    <div id="flush-collapseTwo" class="accordion-collapse collapse" aria-labelledby="flush-headingTwo" data-bs-parent="#accordionFlushExample">
+      <div class="accordion-body">Before enrolling in the courses, it is recommended that you have a basic understanding of HTML, CSS, and JavaScript. Familiarity with programming concepts will also be beneficial.</div>
+    </div>
+  </div>
+  <div class="accordion-item">
+    <h2 class="accordion-header" id="flush-headingThree">
+      <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#flush-collapseThree" aria-expanded="false" aria-controls="flush-collapseThree">
+        What supports are available during the courses?
+      </button>
+    </h2>
+    <div id="flush-collapseThree" class="accordion-collapse collapse" aria-labelledby="flush-headingThree" data-bs-parent="#accordionFlushExample">
+      <div class="accordion-body">Throughout the courses, you will have access to various support resources, including instructor assistance, peer collaboration, and a wealth of online materials. Our community forums and live Q&A sessions are also available to help you with any questions or challenges you may encounter.</div>
+    </div>
+  </div>
+</div>
+    </div>
+ </section>
+
+ <!-- Instructors Section -->
+ <section class="bg-primary text-light" id="instructors">
+    <div class="container">
+    <div class="row text-center g-4 py-4">
+        <div class="col-md-6 col-lg-3 text-center">
+            <div class="card bg-light text-dark">
+                <div class="card-body">
+                    <img src="https://randomuser.me/api/portraits/men/10.jpg" alt="" class="img-fluid rounded-circle mb-3">
+                    <h4 class="card-title">Mark Kingdley</h4>
+                    <p class="card-text">Mark is a seasoned web developer with over 5 years
+                         of experience in building dynamic web applications.
+                        </p>
+                        <a class="bi bi-facebook text-dark mx-1" href="#"></a>
+                        <a class="bi bi-twitter text-dark mx-1" href="#"></a>
+                        <a class="bi bi-linkedin text-dark mx-1" href="#"></a>
+                        <a class="bi bi-instagram text-dark mx-1" href="#"></a>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-6 col-lg-3 text-center">
+            <div class="card bg-light text-dark">
+                <div class="card-body">
+                    <img src="images/joshua.png" alt="" class="img-fluid rounded-circle mb-3">
+                    <h4 class="card-title">Joshua Kolawole</h4>
+                    <p class="card-text">Joshua is a skilled front-end developer with a passion for creating 
+                        beautiful and user-friendly interfaces.
+                    </p>
+                    <a class="bi bi-facebook text-dark mx-1" href="#"></a>
+                        <a class="bi bi-twitter text-dark mx-1" href="#"></a>
+                        <a class="bi bi-linkedin text-dark mx-1" href="#"></a>
+                        <a class="bi bi-instagram text-dark mx-1" href="#"></a>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-6 col-lg-3 text-center">
+            <div class="card bg-light text-dark">
+                <div class="card-body">
+                    <img src="https://randomuser.me/api/portraits/women/6.jpg" alt="" class="img-fluid rounded-circle mb-3">
+                    <h4 class="card-title">Elizebeth Martin</h4>
+                    <p class="card-text">Elizebeth is a talented back-end developer with a strong background in server-side programming.
+                    </p>
+                        <a class="bi bi-facebook text-dark mx-1" href="#"></a>
+                        <a class="bi bi-twitter text-dark mx-1" href="#"></a>
+                        <a class="bi bi-linkedin text-dark mx-1" href="#"></a>
+                        <a class="bi bi-instagram text-dark mx-1" href="#"></a>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-6 col-lg-3 text-center">
+            <div class="card bg-light text-dark">
+                <div class="card-body">
+                    <img src="https://randomuser.me/api/portraits/women/3.jpg" alt="" class="img-fluid rounded-circle mb-3">
+                    <h4 class="card-title">Rose Rico</h4>
+                    <p class="card-text">Rose is a skilled front-end developer with a passion for creating
+                        beautiful and user-friendly interfaces.
+                    </p>
+                    <a class="bi bi-facebook text-dark mx-1" href="#"></a>
+                    <a class="bi bi-twitter text-dark mx-1" href="#"></a>
+                        <a class="bi bi-linkedin text-dark mx-1" href="#"></a>
+                        <a class="bi bi-instagram text-dark mx-1" href="#"></a>
+                </div>
+            </div>
+        </div>
+    </div>
+    </div>
+ </section>
+
+ <!-- Contact Section -->
+ <section>
+    <div class="container">
+        <div class="row justify-content-between align-items-center">
+<div class="col-md">
+            <h2 class="text-center">Contact Info</h2>
+<ul class="list-group list-group-flush">
+  <li class="list-group-item"><span class="fw-bold">Main Location: </span>Ikorodu, Lagos</li>
+  <li class="list-group-item"><span class="fw-bold">Enrollment Phone: </span>+234908384849</li>
+  <li class="list-group-item"><span class="fw-bold">Student Phone: </span>+234 123 4567</li>
+  <li class="list-group-item"><span class="fw-bold">Student Email: </span>joshuakaykeh@gmail.com</li>
+
+</ul>
+</div>
+<div class="col-md text-center">
+<img src="images/contact (2).png" alt="" class="img-fluid text-dark w-50">
+</div>
+    </div>
+ </section>
+
+ <!-- Footer -->
+ <section class="p-3 bg-dark text-light text-center position-relative">
+    <div class="container">
+        <p>&copy; JoshWebWorld. All rights reserved.</p>
+
+        <a href="#">
+            <i class="bi bi-arrow-up-circle h1 position-absolute bottom-0 end-0 px-5"></i>
+        </a>
+        
+    </div>
+ </section>
+</body>
+
+</html>
